@@ -1,0 +1,1 @@
+Tag string must start with **#** character, may contain hyphens, underscores and alphanumerical characters. String component after the **#** character must start with letter, digit or underscore. Possible regex that matches tag format is as follows: ```#(?<tag>[\w][\w-]+)```
